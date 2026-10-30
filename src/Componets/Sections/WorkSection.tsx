@@ -38,7 +38,7 @@ function WorkSection() {
               <div className="mt-8 grid grid-cols-[1fr_2fr_auto] items-start gap-5 border-t border-paper/25 pt-4 font-mono text-[0.68rem] uppercase leading-[1.45] max-[720px]:grid-cols-[1fr_auto]">
                 <span>{project.type}</span>
                 <p className="max-w-80 normal-case max-[720px]:col-span-full max-[720px]:row-start-2">{project.description}</p>
-                <a className="text-[1.4rem] max-[720px]:col-start-2 max-[720px]:row-start-1" href={project.url ?? '#contact'} target={project.url ? '_blank' : undefined} rel={project.url ? 'noreferrer' : undefined} aria-label={project.url ? `Open ${project.title} project` : `Learn more about ${project.title}`}><ArrowUpRight /></a>
+                <a className="grid size-12 place-items-center rounded-full bg-acid text-[1.65rem] text-ink transition-transform duration-200 hover:scale-110 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-paper [&>span]:ml-0 max-[720px]:col-start-2 max-[720px]:row-start-1" href={project.url ?? '#contact'} target={project.url ? '_blank' : undefined} rel={project.url ? 'noreferrer' : undefined} aria-label={project.url ? `Open ${project.title} project` : `Learn more about ${project.title}`}><ArrowUpRight /></a>
               </div>
             </div>
           </article>
